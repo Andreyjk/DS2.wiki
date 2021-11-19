@@ -3,3 +3,7 @@
 ***
 
 ![](https://github.com/Andreyjk/DS2/blob/96e04863c8cdf23c3ae9fb7069908b6b4ef5e860/Casos%20de%20uso%20realizar%20compra.JPG)
+
+***
+
+![](https://github.com/Andreyjk/DS2/blob/92a50f4fa58bb597f7d02f02a4a6e97eec17db59/Diagrama%20Caso%20de%20Uso.PNG)
