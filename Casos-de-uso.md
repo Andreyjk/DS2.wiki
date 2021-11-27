@@ -6,4 +6,4 @@
 
 ***
 
-![](https://github.com/Andreyjk/DS2/blob/92a50f4fa58bb597f7d02f02a4a6e97eec17db59/Diagrama%20Caso%20de%20Uso.PNG)
+![](https://github.com/Andreyjk/DS2/blob/7532e3e0acefa078d47cc9ed4460af500a3efbf0/Caso%20de%20uso%20do%20projeto%20-%20FINAL.jpg)
