@@ -1,7 +1,3 @@
 Diagramas de atividades
 
-![](https://github.com/Andreyjk/DS2/blob/153078b2d7ef071dcc8543d1e317053bfafe3609/Diagrama%20de%20Atividade.PNG)
-
-***
-
-![](https://github.com/Andreyjk/DS2/blob/153078b2d7ef071dcc8543d1e317053bfafe3609/diagrama%20de%20Atividade%202.PNG)
+![](https://github.com/Andreyjk/DS2/blob/96210fa36983e041ccc0a7e886c7f68d528b22e1/Diagrama%20de%20Atividade%20(1).PNG)
