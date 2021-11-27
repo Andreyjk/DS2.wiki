@@ -1,19 +1,19 @@
 Diagramas de Sequência
 
-![](https://github.com/Andreyjk/DS2/blob/33e604c6d5873a6c48b00507cff2d7d2487ed9f4/WhatsApp%20Image%202021-11-19%20at%2014.06.30.jpeg)
+![](https://github.com/Andreyjk/DS2/blob/7532e3e0acefa078d47cc9ed4460af500a3efbf0/Diagrama%20de%20sequ%C3%AAncia%20(Comprar).JPG)
 
 ***
 
-![](https://github.com/Andreyjk/DS2/blob/33e604c6d5873a6c48b00507cff2d7d2487ed9f4/WhatsApp%20Image%202021-11-19%20at%2014.06.31%20(1).jpeg)
+![](https://github.com/Andreyjk/DS2/blob/7532e3e0acefa078d47cc9ed4460af500a3efbf0/Diagrama%20de%20sequ%C3%AAncia%20(Vender).JPG)
 
 ***
 
-![](https://github.com/Andreyjk/DS2/blob/33e604c6d5873a6c48b00507cff2d7d2487ed9f4/WhatsApp%20Image%202021-11-19%20at%2014.06.31.jpeg)
+![](https://github.com/Andreyjk/DS2/blob/7532e3e0acefa078d47cc9ed4460af500a3efbf0/Diagrama%20de%20sequ%C3%AAncia%20(Acompanhar%20pedido).JPG)
 
 ***
 
-![](https://github.com/Andreyjk/DS2/blob/edc1e58f6b0d214a7b81b6f6377bac47abc4f552/Cadastro1.PNG)
+![](https://github.com/Andreyjk/DS2/blob/7532e3e0acefa078d47cc9ed4460af500a3efbf0/Diagrama%20de%20sequ%C3%AAncia%20(Cancelamento%20do%20pedido).JPG)
 
 ***
 
-![](https://github.com/Andreyjk/DS2/blob/edc1e58f6b0d214a7b81b6f6377bac47abc4f552/Venda1.PNG)
+![](https://github.com/Andreyjk/DS2/blob/7532e3e0acefa078d47cc9ed4460af500a3efbf0/Diagrama%20de%20sequ%C3%AAncia%20(Entregar%20produto).JPG)
